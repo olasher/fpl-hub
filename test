@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial MVP: live FPL sentiment voting + real-time updates"
+git branch -M main
+git remote add origin https://github.com/olasher/fpl-hub.git
+git push -u origin main
